@@ -1,5 +1,3 @@
-export { advanceEngagementPhase } from './actions/advanceEngagementPhase.js';
-export { confirmCultureFact } from './actions/confirmCultureFact.js';
-export { registerRegistryEntry } from './actions/registerRegistryEntry.js';
-export { runGovernorCheck } from './actions/runGovernorCheck.js';
-export { verifyRegulatoryBody } from './actions/verifyRegulatoryBody.js';
+export { confirmTaxonomyScheme } from './actions/confirmTaxonomyScheme.js';
+export { recordCrosswalkEdge } from './actions/recordCrosswalkEdge.js';
+export { registerConceptNode } from './actions/registerConceptNode.js';
